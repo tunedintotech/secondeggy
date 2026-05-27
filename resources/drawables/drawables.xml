@@ -1,0 +1,5 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="../images/EGGY-SAD.png" />
+    <bitmap id="EggySad" filename="../images/EGGY-SAD.png" />
+    <bitmap id="EggyHappy" filename="../images/EGGY-HAPPY.png" />
+</drawables>
